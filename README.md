@@ -6,8 +6,9 @@ Draw your alphabet, get a font you can install. Runs in the browser.
 
 Live at [glyph.flynndiener.ch](https://glyph.flynndiener.ch). Draw on screen or write on a printed sheet, then type with the result.
 
-<!-- TODO: docs/demo.gif, drawing a few letters and typing with the exported font -->
-<p align="center"><em>Demo GIF goes here.</em></p>
+<p align="center">
+  <img src="docs/demo.gif" alt="Six letters drawn in their cells, then the word handmade typed in the finished font" width="720">
+</p>
 
 ## What it does
 
