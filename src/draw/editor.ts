@@ -83,7 +83,7 @@ export function createEditor(project: Project): (char: string, variant: number) 
     context.lineTo(CELL.width, CELL.xHeight);
     context.stroke();
     context.setLineDash([]);
-    context.strokeStyle = readToken('--color-accent');
+    context.strokeStyle = readToken('--color-baseline');
     context.beginPath();
     context.moveTo(0, CELL.baseline);
     context.lineTo(CELL.width, CELL.baseline);

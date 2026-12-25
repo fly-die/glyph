@@ -97,7 +97,7 @@ export function createCell(char: string, project: Project, settings: Settings, o
     const variant = variants[current] ?? { strokes: [], traced: null };
     paintCell(context, variant, settings.value.guideLetters ? char : null);
     if (active) {
-      context.fillStyle = readToken('--color-ink');
+      context.fillStyle = readToken('--color-pen');
       fillStroke(context, active.stroke);
     }
     const filled = isFilled(variant);

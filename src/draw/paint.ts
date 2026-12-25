@@ -14,7 +14,7 @@ export function drawGuides(context: CanvasRenderingContext2D): void {
   context.lineTo(CELL.width, CELL.xHeight + 0.5);
   context.stroke();
 
-  context.strokeStyle = readToken('--color-accent');
+  context.strokeStyle = readToken('--color-baseline');
   context.setLineDash([]);
   context.beginPath();
   context.moveTo(0, CELL.baseline + 0.5);
@@ -85,7 +85,7 @@ export function paintCell(
   drawGuides(context);
   const empty = glyph.strokes.length === 0 && !glyph.traced?.length;
   if (empty && guideLetter) drawGuideLetter(context, guideLetter);
-  context.fillStyle = readToken('--color-ink');
+  context.fillStyle = readToken('--color-pen');
   if (glyph.traced?.length && glyph.strokes.length === 0) fillContours(context, glyph.traced);
   for (const stroke of glyph.strokes) fillStroke(context, stroke);
 }
