@@ -19,7 +19,7 @@ if (!root) throw new Error('Missing #app element');
 const project = loadPersistedProject();
 const settings = loadPersistedSettings();
 mountTheme(settings);
-const main = mountShell(root, settings);
+const main = mountShell(root, settings, project);
 const liveFont = mountLiveFont(project);
 mountGrid(main, project, settings, 1, createEditor(project));
 const tester = mountTester(main, 2, project, liveFont);

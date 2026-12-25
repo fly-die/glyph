@@ -79,8 +79,25 @@ a:hover {
 
 .page__meta {
   /* Sits in the middle on wide screens, makes room for the switch on narrow ones. */
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
   margin: 0 auto;
   color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.page__track {
+  position: relative;
+  width: 10rem;
+  height: 2px;
+  background: var(--color-rule);
+}
+
+.page__track-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--color-ink);
 }
 
 @media (max-width: 40rem) {
